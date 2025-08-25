@@ -1,31 +1,42 @@
-SnipeHead Mining Decentralized
+# SnipeHead Mining Decentralized
 
-Overview
-SnipeHead Mining Decentralized is a smart contract-based staking (mining) system for the SnipeHead (SHD) token on the PulseChain blockchain. Users can "mine" by depositing SHD tokens into the contract, earning rewards in additional SHD tokens over time based on a fixed reward rate. The system is designed to be decentralized, secure, and non-reentrant, leveraging OpenZeppelin libraries for ERC20 handling and permit-based approvals.
-The SHD token is an ERC20 token with a total supply of 21,000,000,000 tokens. The mining contract allows users to stake their SHD, accumulate rewards proportional to their staked amount and the time staked, and withdraw (unmine) at any time while claiming accrued rewards.
-Key Features:
+## Contract Addresses
+- **SnipeHead**: `0x7E5A488756c3FEe54248f97a36dF5B0e9cf27d8d` - Main
+- **SnipeHeadMining**: `0xF5e97b7167Fa1618965f36C08f1263b722FE60Ea` - Mainnet
+- **SnipeHeadMining**: `0x9404f213638f94169F0a6180224E4717CDE6C246` - Testnet
 
-Staking (Mining): Deposit SHD tokens using EIP-2612 permit for gas-efficient, approval-free transactions.
-Rewards: Earn SHD rewards at a fixed rate of approximately 0.000000031771820820 SHD per block per staked SHD.
-Unstaking (Unmining): Withdraw staked tokens and claim rewards anytime.
-Claim Rewards: Harvest rewards without unstaking.
-Security: Uses ReentrancyGuard to prevent attacks, and SafeERC20 for secure token transfers.
-Deployment: Optimized for PulseChain, a high-performance Ethereum fork.
+## Overview
 
-Visit the official portal: https://www.snipehead.xyz
-Smart Contracts
+**SnipeHead Mining Decentralized** is a smart contract-based staking (mining) system for the **SnipeHead (SHD)** token on the **PulseChain blockchain**. Users can "mine" by depositing SHD tokens into the contract, earning rewards in additional SHD tokens over time based on a fixed reward rate. 
 
-SnipeHead.sol: The ERC20 token contract for SHD, including permit support.
-SnipeheadMiningDecentralized.sol: The core mining/staking contract where users deposit SHD to earn rewards.
-MaliciousContract.sol: A test contract for simulating reentrancy attacks during development.
+The system is designed to be decentralized, secure, and non-reentrant, leveraging OpenZeppelin libraries for ERC20 handling and permit-based approvals.
 
-Reward Mechanism
+The SHD token is an **ERC20 token** with a total supply of **21,000,000,000 tokens**. The mining contract allows users to stake their SHD tokens, accumulate rewards proportional to their staked amount and the time staked, and withdraw (unmine) at any time while claiming accrued rewards.
+
+### Key Features:
+- **Staking (Mining)**: Deposit SHD tokens using **EIP-2612 permit** for gas-efficient, approval-free transactions.
+- **Rewards**: Earn SHD rewards at a fixed rate of approximately `0.000000031771820820 SHD` per block per staked SHD.
+- **Unstaking (Unmining)**: Withdraw staked tokens and claim rewards anytime.
+- **Claim Rewards**: Harvest rewards without unstaking.
+- **Security**: Uses **ReentrancyGuard** to prevent attacks, and **SafeERC20** for secure token transfers.
+- **Deployment**: Optimized for **PulseChain**, a high-performance Ethereum fork.
+
+Visit the official portal: [https://www.snipehead.xyz](https://www.snipehead.xyz)
+
+## Smart Contracts
+
+- **SnipeHead.sol**: The ERC20 token contract for SHD, including permit support.
+- **SnipeheadMiningDecentralized.sol**: The core mining/staking contract where users deposit SHD to earn rewards.
+- **MaliciousContract.sol**: A test contract for simulating reentrancy attacks during development.
+
+## Reward Mechanism
+
 Rewards are calculated using the formula:
 
+```plaintext
 Reward per block = (blocks elapsed) × rewardRate × totalMined / 1e18
 User's share = (user's minedAmount × accRewardPerShare) / 1e18 - user's rewardDebt
 
-The rewardRate is fixed at 31771820820 (scaled for precision). Rewards are minted from the contract's SHD balance, which should be pre-funded by the deployer.
 Installation
 This project uses Hardhat for development, testing, and deployment. Prerequisites:
 
