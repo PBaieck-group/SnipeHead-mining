@@ -5,9 +5,9 @@
 - **SnipeHeadMining**: `0xF5e97b7167Fa1618965f36C08f1263b722FE60Ea` - Mainnet
 - **SnipeHeadMining**: `0x9404f213638f94169F0a6180224E4717CDE6C246` - Testnet
 
-**SnipeHead Mining Fallback**: https://ipfs.io/ipfs/bafkreiasesrdgmhx77v2k5lcwbzs4wxd3a5flnu775xzxjcipb37mthgt4/
+**SnipeHead Mining Fallback**: https://ipfs.io/ipfs/bafybeibzsdchcbl376jbvajpwj2fvazjfuicfr2h4awwk24xnqrih7f5ny/
 
-**bafkreiasesrdgmhx77v2k5lcwbzs4wxd3a5flnu775xzxjcipb37mthgt4** 
+**bafybeibzsdchcbl376jbvajpwj2fvazjfuicfr2h4awwk24xnqrih7f5ny** 
 
 ## Overview
 
